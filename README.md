@@ -157,16 +157,9 @@ TAGCTAGCTAGCTAGCTAGCTAGCTAGCT...
 - Custom DnaA box motifs can be added to the `DNA_A_BOXES` list in `plasmid.py`
 - Marker sequences in `marker.py` can be customized for different organisms or applications
 
-## Future Enhancements
-
-- Support for multiple ori types (circular vs. linear)
-- Integration with sequence validation tools
-- Codon optimization
-- Advanced constraint checking
-- GUI interface
 
 ## Author
 
-Created for synthetic biology and bioinformatics projects.
+Created for bioinformatics projects.
 
 ---
